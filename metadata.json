@@ -1,0 +1,6 @@
+{
+  "name": "The Freedom Program",
+  "description": "A high-performance modern mental wellness program combining Rapid Transformational Therapy (RTT®) and coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
